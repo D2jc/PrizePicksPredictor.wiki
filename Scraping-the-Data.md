@@ -11,7 +11,7 @@ Before you begin, ensure you have the following installed:
 ### Installation
 1. **Clone the Repository**
   ```bash
-  git clone https://github.com/m1nce/prize-harvest.git
+  git clone https://github.com/D2jc/PrizePicksPredictor.git
   ```
 
 2. **Navigate to the Project Directory**
