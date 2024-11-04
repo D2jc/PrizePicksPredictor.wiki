@@ -15,7 +15,7 @@ Before you begin, ensure you have the following installed:
   ```
 
 2. **Navigate to the Project Directory**
- bash
+ ```bash
  cd PrizePicksPredictor ```
 
 3. **Install necessary Python Packages** \
